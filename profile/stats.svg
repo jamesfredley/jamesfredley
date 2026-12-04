@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">James Fredley's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Commits  : 30787, Total PRs: 1244, Total PRs Merged: 1114, Total PRs Reviewed: 491, Total Issues: 361, Contributed to (last year): 157</desc>
+        <desc id="descId">Total Commits  : 30833, Total PRs: 1244, Total PRs Merged: 1117, Total PRs Reviewed: 502, Total Issues: 361, Contributed to (last year): 157</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 87.12074062551727;
+        stroke-dashoffset: 87.12074062480781;
       }
     }
   
@@ -210,7 +210,7 @@
         x="219.01"
         y="12.5"
         data-testid="reviews"
-      >491</text>
+      >502</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
